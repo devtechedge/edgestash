@@ -22,12 +22,12 @@
     "start": "node dist/cli.js"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "@upstash/ratelimit": "^2.2.0",
-    "@upstash/redis": "^1.39.0",
-    "@vercel/blob": "^2.8.2",
-    "tsx": "^4.23.15",
-    "vitest": "^5.0.5"
+    "@types/node": "^26.6.12",
+    "@upstash/ratelimit": "^2.2.4",
+    "@upstash/redis": "^1.41.1",
+    "@vercel/blob": "^2.9.0",
+    "tsx": "^4.23.16",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "fengari": "^0.1.5"

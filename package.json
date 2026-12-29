@@ -14,7 +14,7 @@
     "conformance": "pnpm --filter edgestash conformance"
   },
   "devDependencies": {
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.17",
     "typescript": "^5.9.3"
   }
 }
